@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:01:58.867105+00:00",
+  "generated_at": "2026-12-05T10:35:07.457097+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 27,
   "flags_collected": 48,
-  "total_views": 1207,
-  "total_visitors": 672,
+  "total_views": 1208,
+  "total_visitors": 673,
   "visitors_yesterday": 1,
   "visitors_30d_average": 2,
   "visitors_record": 59,
@@ -25,7 +25,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 303,
+      "visitors": 304,
       "members": [
         "United States"
       ]
@@ -243,7 +243,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 303,
+      "visitors": 304,
       "members": [
         "United States"
       ]
@@ -285,7 +285,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 303,
+      "visitors": 304,
       "members": [
         "United States"
       ],
