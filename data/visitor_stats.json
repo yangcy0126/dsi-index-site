@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:22:05.869763+00:00",
+  "generated_at": "2026-12-09T15:14:34.467171+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -9,10 +9,10 @@
     "Hong Kong",
     "Macao"
   ],
-  "total_countries": 28,
-  "flags_collected": 49,
-  "total_views": 1213,
-  "total_visitors": 678,
+  "total_countries": 29,
+  "flags_collected": 50,
+  "total_views": 1217,
+  "total_visitors": 681,
   "visitors_yesterday": 2,
   "visitors_30d_average": 2,
   "visitors_record": 59,
@@ -25,7 +25,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 308,
+      "visitors": 310,
       "members": [
         "United States"
       ]
@@ -199,6 +199,14 @@
       ]
     },
     {
+      "code": "EG",
+      "country": "Egypt",
+      "visitors": 1,
+      "members": [
+        "Egypt"
+      ]
+    },
+    {
       "code": "IE",
       "country": "Ireland",
       "visitors": 1,
@@ -251,7 +259,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 308,
+      "visitors": 310,
       "members": [
         "United States"
       ]
@@ -293,7 +301,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 308,
+      "visitors": 310,
       "members": [
         "United States"
       ],
