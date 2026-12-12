@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:09:02.278166+00:00",
+  "generated_at": "2026-12-12T19:46:18.532674+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,13 +11,13 @@
   ],
   "total_countries": 29,
   "flags_collected": 50,
-  "total_views": 1220,
-  "total_visitors": 684,
-  "visitors_yesterday": 2,
+  "total_views": 1221,
+  "total_visitors": 685,
+  "visitors_yesterday": 0,
   "visitors_30d_average": 2,
   "visitors_record": 59,
   "visitors_record_date": "August 9, 2026",
-  "views_yesterday": 2,
+  "views_yesterday": 0,
   "views_30d_average": 2,
   "views_record": 108,
   "views_record_date": "March 22, 2026",
@@ -167,6 +167,14 @@
       ]
     },
     {
+      "code": "IL",
+      "country": "Israel",
+      "visitors": 2,
+      "members": [
+        "Israel"
+      ]
+    },
+    {
       "code": "RU",
       "country": "Russia",
       "visitors": 2,
@@ -212,14 +220,6 @@
       "visitors": 1,
       "members": [
         "Ireland"
-      ]
-    },
-    {
-      "code": "IL",
-      "country": "Israel",
-      "visitors": 1,
-      "members": [
-        "Israel"
       ]
     },
     {
