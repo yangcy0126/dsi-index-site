@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:15:01.398195+00:00",
+  "generated_at": "2026-12-13T23:55:12.126262+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 29,
   "flags_collected": 50,
-  "total_views": 1222,
-  "total_visitors": 686,
+  "total_views": 1225,
+  "total_visitors": 688,
   "visitors_yesterday": 1,
   "visitors_30d_average": 2,
   "visitors_record": 59,
@@ -161,7 +161,7 @@
     {
       "code": "EG",
       "country": "Egypt",
-      "visitors": 2,
+      "visitors": 4,
       "members": [
         "Egypt"
       ]
