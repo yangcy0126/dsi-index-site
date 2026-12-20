@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:37:16.561262+00:00",
+  "generated_at": "2026-12-20T11:13:14.963408+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 29,
   "flags_collected": 50,
-  "total_views": 1227,
-  "total_visitors": 690,
+  "total_views": 1228,
+  "total_visitors": 691,
   "visitors_yesterday": 0,
   "visitors_30d_average": 2,
   "visitors_record": 59,
@@ -79,19 +79,19 @@
       ]
     },
     {
+      "code": "NL",
+      "country": "Netherlands",
+      "visitors": 13,
+      "members": [
+        "Netherlands"
+      ]
+    },
+    {
       "code": "GR",
       "country": "Greece",
       "visitors": 12,
       "members": [
         "Greece"
-      ]
-    },
-    {
-      "code": "NL",
-      "country": "Netherlands",
-      "visitors": 12,
-      "members": [
-        "Netherlands"
       ]
     },
     {
@@ -362,20 +362,20 @@
       "is_focus_region": false
     },
     {
+      "code": "NL",
+      "country": "Netherlands",
+      "visitors": 13,
+      "members": [
+        "Netherlands"
+      ],
+      "is_focus_region": false
+    },
+    {
       "code": "GR",
       "country": "Greece",
       "visitors": 12,
       "members": [
         "Greece"
-      ],
-      "is_focus_region": false
-    },
-    {
-      "code": "NL",
-      "country": "Netherlands",
-      "visitors": 12,
-      "members": [
-        "Netherlands"
       ],
       "is_focus_region": false
     },
