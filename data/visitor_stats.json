@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:19:23.310844+00:00",
+  "generated_at": "2026-12-23T07:47:53.627568+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -9,10 +9,10 @@
     "Hong Kong",
     "Macao"
   ],
-  "total_countries": 29,
-  "flags_collected": 50,
-  "total_views": 1230,
-  "total_visitors": 693,
+  "total_countries": 30,
+  "flags_collected": 51,
+  "total_views": 1231,
+  "total_visitors": 694,
   "visitors_yesterday": 1,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -244,6 +244,14 @@
       "visitors": 1,
       "members": [
         "Peru"
+      ]
+    },
+    {
+      "code": "PL",
+      "country": "Poland",
+      "visitors": 1,
+      "members": [
+        "Poland"
       ]
     },
     {
