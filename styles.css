@@ -885,30 +885,6 @@ h3 {
   margin: 0;
 }
 
-.site-credit {
-  width: min(calc(100% - 40px), var(--max));
-  margin: 0 auto;
-  padding: 10px 36px 22px;
-  border: 1px solid var(--line-strong);
-  border-top: 0;
-  border-radius: 0;
-  background: #eef1f4;
-  color: #56616c;
-  font-size: 0.76rem;
-  text-align: right;
-}
-
-.site-credit a {
-  color: var(--accent-dark);
-  font-weight: 600;
-}
-
-.site-credit a:hover,
-.site-credit a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
 .site-visitors {
   width: min(calc(100% - 40px), var(--max));
   margin: 0 auto;
@@ -1214,13 +1190,8 @@ h3 {
     padding: 20px 18px 32px;
   }
 
-  .site-visitors,
-  .site-credit {
+  .site-visitors {
     width: 100%;
-  }
-
-  .site-credit {
-    padding: 10px 18px 20px;
   }
 
   .visitors-card {
