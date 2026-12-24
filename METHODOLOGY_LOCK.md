@@ -1,7 +1,7 @@
 # WDSI construction: November 19, 2026
 
 The website uses the document-weighted WDSI for all 15 economies. The
-[November 19 paper, Section 2.2.3](ssrn-6437669.pdf#page=8) uses document
+[paper, Section 2.2.3](ssrn-6437669.pdf?v=20261223-084f5420#page=6) uses document
 weights for Stock Connect but day weights for its international estimates. A
 website release date is not the end of the observation or regression sample.
 
@@ -25,7 +25,7 @@ The [international weighting comparison](data/wdsi_weighting_comparison_20261119
 pairs the paper's estimates with document-weighted estimates on the same financial
 samples. Its period signals use the historical text vintage, not the extended site
 vintage. It contains estimates and index inputs, not raw financial observations.
-To regenerate the frozen download, run `python scripts/export_wdsi_weighting_comparison.py PATH_TO_VERIFIED_RERUN`;
+To regenerate the frozen download, use the [repository snapshot with the November 19 PDF](https://github.com/yangcy0126/dsi-index-site/tree/88317e219d781c86ea48b1252008487f5a046049) and run `python scripts/export_wdsi_weighting_comparison.py PATH_TO_VERIFIED_RERUN`;
 routine index updates do not change it.
 
 - `inputs/reviewed_daily.csv.gz`: original three-branch calendar/minima plus the WDSI sums and counts from the final active country score files on that calendar. Use the score record's assigned date (`time`). In the combined three-branch files, `publication` retains its historical meaning; in WDSI-only data it means `doc_count > 0`. For instance, 33 historical Canadian publication dates have no accepted document in the current score store. We do not reconstruct documents from an old daily score or append superseded records.
