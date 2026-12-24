@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:47:53.627568+00:00",
+  "generated_at": "2026-12-24T00:58:00.476342+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 30,
   "flags_collected": 51,
-  "total_views": 1231,
-  "total_visitors": 694,
+  "total_views": 1232,
+  "total_visitors": 695,
   "visitors_yesterday": 1,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -65,7 +65,7 @@
     {
       "code": "JP",
       "country": "Japan",
-      "visitors": 24,
+      "visitors": 25,
       "members": [
         "Japan"
       ]
@@ -354,7 +354,7 @@
     {
       "code": "JP",
       "country": "Japan",
-      "visitors": 24,
+      "visitors": 25,
       "members": [
         "Japan"
       ],
