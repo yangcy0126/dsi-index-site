@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:29:23.238306+00:00",
+  "generated_at": "2026-12-26T22:09:25.706857+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 30,
   "flags_collected": 52,
-  "total_views": 1239,
-  "total_visitors": 701,
+  "total_views": 1240,
+  "total_visitors": 702,
   "visitors_yesterday": 3,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -129,7 +129,7 @@
     {
       "code": "CH",
       "country": "Switzerland",
-      "visitors": 7,
+      "visitors": 8,
       "members": [
         "Switzerland"
       ]
