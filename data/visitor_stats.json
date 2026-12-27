@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:09:25.706857+00:00",
+  "generated_at": "2026-12-27T14:51:38.243230+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 30,
   "flags_collected": 52,
-  "total_views": 1240,
-  "total_visitors": 702,
+  "total_views": 1242,
+  "total_visitors": 704,
   "visitors_yesterday": 3,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -57,7 +57,7 @@
     {
       "code": "TW",
       "country": "Taiwan",
-      "visitors": 40,
+      "visitors": 41,
       "members": [
         "Taiwan"
       ]
@@ -143,6 +143,14 @@
       ]
     },
     {
+      "code": "EG",
+      "country": "Egypt",
+      "visitors": 5,
+      "members": [
+        "Egypt"
+      ]
+    },
+    {
       "code": "AU",
       "country": "Australia",
       "visitors": 4,
@@ -156,14 +164,6 @@
       "visitors": 4,
       "members": [
         "Cyprus"
-      ]
-    },
-    {
-      "code": "EG",
-      "country": "Egypt",
-      "visitors": 4,
-      "members": [
-        "Egypt"
       ]
     },
     {
@@ -299,7 +299,7 @@
     {
       "code": "TW",
       "country": "Taiwan",
-      "visitors": 40,
+      "visitors": 41,
       "members": [
         "Taiwan"
       ]
@@ -345,7 +345,7 @@
     {
       "code": "TW",
       "country": "Taiwan",
-      "visitors": 40,
+      "visitors": 41,
       "members": [
         "Taiwan"
       ],
