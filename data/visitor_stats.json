@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:42:53.477988+00:00",
+  "generated_at": "2026-12-29T19:14:52.722424+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -10,9 +10,9 @@
     "Macao"
   ],
   "total_countries": 30,
-  "flags_collected": 52,
-  "total_views": 1243,
-  "total_visitors": 705,
+  "flags_collected": 53,
+  "total_views": 1245,
+  "total_visitors": 707,
   "visitors_yesterday": 1,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -25,7 +25,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 320,
+      "visitors": 322,
       "members": [
         "United States"
       ]
@@ -267,7 +267,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 320,
+      "visitors": 322,
       "members": [
         "United States"
       ]
@@ -309,7 +309,7 @@
     {
       "code": "US",
       "country": "United States",
-      "visitors": 320,
+      "visitors": 322,
       "members": [
         "United States"
       ],
