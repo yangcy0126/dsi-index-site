@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:49:53.129657+00:00",
+  "generated_at": "2026-12-30T07:28:23.807875+00:00",
   "available": true,
   "counter_id": "DVgZ",
   "source": "Flag Counter public overview",
@@ -11,8 +11,8 @@
   ],
   "total_countries": 30,
   "flags_collected": 53,
-  "total_views": 1245,
-  "total_visitors": 707,
+  "total_views": 1247,
+  "total_visitors": 709,
   "visitors_yesterday": 2,
   "visitors_30d_average": 1,
   "visitors_record": 59,
@@ -87,19 +87,19 @@
       ]
     },
     {
+      "code": "FR",
+      "country": "France",
+      "visitors": 12,
+      "members": [
+        "France"
+      ]
+    },
+    {
       "code": "GR",
       "country": "Greece",
       "visitors": 12,
       "members": [
         "Greece"
-      ]
-    },
-    {
-      "code": "FR",
-      "country": "France",
-      "visitors": 11,
-      "members": [
-        "France"
       ]
     },
     {
@@ -183,6 +183,14 @@
       ]
     },
     {
+      "code": "PL",
+      "country": "Poland",
+      "visitors": 2,
+      "members": [
+        "Poland"
+      ]
+    },
+    {
       "code": "RU",
       "country": "Russia",
       "visitors": 2,
@@ -244,14 +252,6 @@
       "visitors": 1,
       "members": [
         "Peru"
-      ]
-    },
-    {
-      "code": "PL",
-      "country": "Poland",
-      "visitors": 1,
-      "members": [
-        "Poland"
       ]
     },
     {
@@ -379,20 +379,20 @@
       "is_focus_region": false
     },
     {
+      "code": "FR",
+      "country": "France",
+      "visitors": 12,
+      "members": [
+        "France"
+      ],
+      "is_focus_region": false
+    },
+    {
       "code": "GR",
       "country": "Greece",
       "visitors": 12,
       "members": [
         "Greece"
-      ],
-      "is_focus_region": false
-    },
-    {
-      "code": "FR",
-      "country": "France",
-      "visitors": 11,
-      "members": [
-        "France"
       ],
       "is_focus_region": false
     },
